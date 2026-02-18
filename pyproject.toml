@@ -1,0 +1,10 @@
+[project]
+name = "social-to-md"
+version = "0.1.0"
+description = "Convert your LinkedIn posts to Markdown"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "requests>=2.32.5",
+    "selectolax>=0.4.6",
+]
